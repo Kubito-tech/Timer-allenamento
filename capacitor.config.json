@@ -1,0 +1,8 @@
+{
+  "appId": "it.hiittimer.app",
+  "appName": "HIIT Timer",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#fafafa"
+  }
+}
